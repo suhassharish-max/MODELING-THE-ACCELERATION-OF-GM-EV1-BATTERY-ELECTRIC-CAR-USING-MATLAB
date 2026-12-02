@@ -1,0 +1,24 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.mex*
+*.slxc
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*.autosave
+
+# Simulink generated files
+*.slxc
+slprj/
+*_rtw/
+
+# MATLAB figures (keep exported PNGs; ignore native FIG unless intentionally committed)
+*.fig
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
