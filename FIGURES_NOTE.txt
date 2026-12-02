@@ -1,0 +1,1 @@
+These PNGs are plotted reproductions of the algorithm transcribed from report pages 15-18. They are not MATLAB screenshots. Run the MATLAB script to generate native MATLAB figures.
